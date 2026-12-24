@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/shouvik126/data-structure-algorithms/tree/master/0009-palindrome-number) |
+| [0319-bulb-switcher](https://github.com/shouvik126/data-structure-algorithms/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shouvik126/data-structure-algorithms/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/shouvik126/data-structure-algorithms/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shouvik126/data-structure-algorithms/tree/master/0628-maximum-product-of-three-numbers) |
@@ -847,4 +848,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shouvik126/data-structure-algorithms/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/shouvik126/data-structure-algorithms/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
