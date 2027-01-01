@@ -471,6 +471,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/shouvik126/data-structure-algorithms/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/shouvik126/data-structure-algorithms/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shouvik126/data-structure-algorithms/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/shouvik126/data-structure-algorithms/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -879,4 +880,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shouvik126/data-structure-algorithms/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shouvik126/data-structure-algorithms/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
